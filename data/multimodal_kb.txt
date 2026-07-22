@@ -1,0 +1,20 @@
+[Domain: College]
+College and university institutions offer higher education undergraduate and postgraduate degree programs, research opportunities, structured semester schedules, state-of-the-art laboratory infrastructure, and comprehensive campus library facilities. Student admissions require academic qualification credentials, entrance examinations, and merit evaluation.
+
+[Domain: Tourism]
+Tourism involves travel for recreation, leisure, cultural immersion, or business purposes. Popular travel options include ecotourism, heritage trails, scenic itineraries, guided city excursions, and local culinary experiences. Tourism plays a pivotal role in boosting economic growth, cultural exchange, and sustainable hospitality management across regional destinations.
+
+[Domain: Healthcare]
+Healthcare services encompass primary medical care, preventative wellness screening, specialized treatments, emergency diagnostics, and modern telemedicine services. Healthcare facilities utilize evidence-based medicine, digital patient health records, and advanced diagnostic imaging to deliver patient-centered medical interventions.
+
+[Domain: Agriculture]
+Agriculture involves crop cultivation, precision farming technologies, livestock management, organic soil enrichment, and sustainable water irrigation systems. Modern agricultural techniques leverage automated crop monitoring, pest control analytics, and climate-resilient farming practices to enhance yield and food security.
+
+[Domain: Library]
+Libraries serve as knowledge repositories offering access to physical book collections, digital e-books, scholarly research journals, archival documents, and structured classification systems (such as Dewey Decimal and Library of Congress). Academic and public libraries provide quiet study environments and reference tools.
+
+[Domain: Museums]
+Museums collect, preserve, exhibit, and interpret objects of artistic, historical, cultural, or scientific significance. Curation teams organize interactive exhibitions, artifact preservation, and educational guided tours for visitors seeking cultural enrichment and historical understanding.
+
+[Domain: Historical Monuments]
+Historical monuments are heritage sites, architectural wonders, ancient forts, and UNESCO World Heritage structures preserved to commemorate cultural heritage. Architectural conservation efforts ensure structural restoration, visitor safety, and educational heritage tourism.
